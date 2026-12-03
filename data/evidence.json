@@ -1,0 +1,29 @@
+[
+  {
+    "evidence_id": "EV-014-01",
+    "case_id": "CASE-2026-014",
+    "original_filename": "usb_file_listing.csv",
+    "file_path": "sample_evidence/usb_file_listing.csv",
+    "file_size": 172,
+    "sha256": "e989d378497ab73057759d7c98fad106d01f6385c3495bf699fbd7cbb4d3a345",
+    "registered_at": "2026-11-27 19:36:08"
+  },
+  {
+    "evidence_id": "EV-014-02",
+    "case_id": "CASE-2026-014",
+    "original_filename": "chat_export_whatsapp.txt",
+    "file_path": "sample_evidence/chat_export_whatsapp.txt",
+    "file_size": 196,
+    "sha256": "ab0fac631b088e4360ff4d208ad46a6ac0416096e367e3012fee40c835a50f94",
+    "registered_at": "2026-11-27 19:36:08"
+  },
+  {
+    "evidence_id": "EV-014-03",
+    "case_id": "CASE-2026-014",
+    "original_filename": "disk_image_sample.bin",
+    "file_path": "sample_evidence/disk_image_sample.bin",
+    "file_size": 16384,
+    "sha256": "a1f259d4365ed4320c377ce26f5c8c56dcdc9a89e7b641bfd8eabfbbeac86654",
+    "registered_at": "2026-11-27 19:36:08"
+  }
+]
