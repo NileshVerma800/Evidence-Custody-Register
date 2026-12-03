@@ -1,3 +1,0 @@
-{"evidence_id": "EV-014-01", "giver": "Intake Officer Patil", "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000", "purpose": "Forensic analysis", "receiver": "Examiner Rao", "timestamp": "2026-11-27 19:36:08"}
-{"evidence_id": "EV-014-01", "giver": "Examiner Rao", "prev_hash": "295a6ded284cc0302f38ede50763297202a33a93807b628e1008c04c2bd8a199", "purpose": "Report review", "receiver": "Supervisor Iyer", "timestamp": "2026-11-27 19:36:08"}
-{"evidence_id": "EV-014-02", "giver": "Intake Officer Patil", "prev_hash": "97bfbecc39a94aa15f290e208e1002935ebcfad696ba62eeb3da83dc0b56cc03", "purpose": "Chat analysis", "receiver": "Examiner Rao", "timestamp": "2026-11-27 19:36:08"}
